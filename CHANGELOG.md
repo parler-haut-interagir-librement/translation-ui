@@ -6,6 +6,13 @@ All notable changes to `phil/translation-ui` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2027-01-01
+
+### Changed
+
+- Accepts `phil/translation-memory` 0.4, the minor version its main branch opens, as well as 0.3: the prices, currencies
+  and percentages that differ from the source are reported with the other checks.
+
 ## 0.1.0-alpha - 2026-12-29
 
 ### Added
